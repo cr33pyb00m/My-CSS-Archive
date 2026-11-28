@@ -1,0 +1,350 @@
+
+/*
+ * ===================================================
+ * SpaceHey Music Layout
+ * Last updated: July 31, 2026 - 07:31 AM
+ * Status: Active (Bug fixes and future updates)
+ * ===================================================
+ */
+
+:root {
+    --shm-logo: "SpaceHey Music";
+    --user-name: "User";
+    --user-genres: "Genre 1 / Genre 2 / Genre 3";
+    --banner-top: url("https://your-top-banner-url.jpg");
+    --banner-bottom: url("https://your-bottom-banner-url.jpg");
+    --banner-sidebar: url("https://your-sidebar-banner-url.jpg");
+}
+
+/* Nav */
+
+nav {
+    margin-bottom: 40px;
+}
+
+/* Nav Music Container */
+
+.nav-music-container {
+    position: absolute; 
+    top: -40px;
+    left: 0px; 
+    width: 100%;
+}
+.nav-music-container .nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    height: 40px;
+    background: #990033;
+    border-bottom: 1px solid #000000;
+}
+.nav-music-container .nav .left {
+    display: flex;
+    align-items: center;
+}
+.nav-music-container .nav .left a {
+    text-decoration: none;
+    text-shadow: none;
+}
+.nav-music-container .nav .left span.logo::before {
+    content: var(--shm-logo);
+    font-size: 20px;
+}
+.nav-music-container .nav .left .logo {
+    width: 104px;
+    height: 32px;
+    color: #FFFFFF;
+    font-size: 0px;
+    font-weight: 600;
+    font-family: "Barlow Condensed", sans-serif;
+    font-style: normal;
+    text-transform: uppercase;
+    text-shadow: 1px 1px 1px black;
+}
+.nav-music-container .nav .right .links {
+    display: flex;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-family: Verdana, Arial, Helvetica, sans-serif;
+}
+.nav-music-container .nav .right .links li::after {
+    content: "|";
+    margin-left: 8px;
+    margin-right: 8px;
+    color: #FFFFFF; 
+    font-size: 90%;
+}
+.nav-music-container .nav .right .links li:last-child::after {
+    display: none;
+}
+.nav-music-container .nav .right .links li a {
+    color: #FFFFFF; 
+    font-size: 90%;
+    font-weight: normal;
+    white-space: nowrap;
+}
+
+/* Main */
+
+main {
+    position: relative;
+}
+main::before {
+    content: ""; 
+    display: block;
+    height: 200px;
+    background-color: #e3e3e3;
+    background-color: var(--gray);
+    background-image: var(--banner-top);
+    background-position: center;
+    background-repeat: repeat;
+    background-size: cover;
+    border: 1px solid #000000;
+    margin-top: -10px;
+}
+main::after {
+    content: ""; 
+    display: block;
+    height: 200px;
+    background-color: #e3e3e3;
+    background-color: var(--gray);
+    background-image: var(--banner-bottom);
+    background-position: center;
+    background-repeat: repeat;
+    background-size: cover;
+    border: 1px solid #000000;
+    margin-bottom: -10px; 
+}
+main .right:not(.nav-music-container .nav .right)::before {
+    content: ""; 
+    display: block;
+    height: 100px;
+    background-color: #e3e3e3;
+    background-color: var(--gray);
+    background-image: var(--banner-sidebar);
+    background-position: center;
+    background-repeat: repeat;
+    background-size: cover;
+    border: 1px solid #000000;
+    margin-bottom: 10px;
+}
+
+/* Genre List */
+
+.profile h1::after,
+.profile span[itemprop="name"] h1::after {
+    content: var(--user-genres);
+    display: block;
+    margin-top: 3.50px; 
+    margin-bottom: 3.50px; 
+    font-size: 8pt;
+    font-weight: bolder;
+}
+
+/* General Info */
+
+.profile .table-section:not(.table-section+.table-section) .heading h4 {
+    display: flex;
+    align-items: center;
+    margin: 0;
+    font-size: 0px;
+    flex-grow: 1;
+}
+.profile .table-section:not(.table-section+.table-section) .heading h4::before {
+    content: var(--user-name);
+    font-size: .8rem;
+    letter-spacing: 0.5px;
+}
+.profile .table-section:not(.table-section+.table-section) .heading h4::after {
+    content: "'s General Info";
+    font-size: .8rem;
+    letter-spacing: 0.5px;
+}
+.profile .table-section:not(:last-child) .details-table tr td:first-child p {
+    font-size: 0px;
+}
+.profile .table-section:not(:last-child) .details-table tr td:first-child p::before {
+    font-size: 12px;
+}
+.profile .table-section:not(:last-child) .details-table tr:nth-child(1) td:first-child p::before {
+    content: "Member Since";
+}
+.profile .table-section:not(:last-child) .details-table tr:nth-child(2) td:first-child p::before {
+    content: "Band Members";
+}
+.profile .table-section:not(:last-child) .details-table tr:nth-child(3) td:first-child p::before {
+    content: "Influences";
+}
+.profile .table-section:not(:last-child) .details-table tr:nth-child(4) td:first-child p::before {
+    content: "Sounds Like";
+}
+.profile .table-section:not(:last-child) .details-table tr:nth-child(5) td:first-child p::before {
+    content: "Record Label";
+}
+.profile .table-section:not(:last-child) .details-table tr:nth-child(6) td:first-child p::before {
+    content: "Type of Label";
+}
+
+/* Blurbs */
+
+.profile .blurbs {
+    border: none;
+    margin-top: 10px;
+}
+.profile .blurbs .heading {
+    display: none;
+}
+.profile .blurbs .inner {
+    display: inline-flex;
+    flex-direction: column;
+    width: 100%;
+    margin: 0px;
+    padding: 0px;
+}
+
+/* Upcoming Shows */
+
+.profile .blurbs .inner .section:nth-child(2) {
+    order: 1;
+    border: 2px solid #60A5FA;
+    border: 2px solid var(--lighter-blue);
+    margin: 0px 0px 0px 0px;
+}
+.profile .blurbs .inner .section:nth-child(2) h4:nth-child(1) {
+    display: flex;
+    flex-grow: 1;
+    align-items: center;
+    width: 100%;
+    background: #60A5FA;
+    background: var(--lighter-blue);
+    padding: 2px 7px;
+    margin: 0;
+    color: white;
+    font-size: 0px;
+}
+.profile .blurbs .inner .section:nth-child(2) h4:nth-child(1)::before {
+    content: "Upcoming Shows";
+    font-size: .8rem;
+}
+.profile .blurbs .inner .section:nth-child(2) p {
+    margin: 0px;
+}
+.profile .blurbs .inner .section:nth-child(2) .details-table tr td {
+    background: #DBEAFE;
+    background: var(--lightest-blue);
+    vertical-align: top;
+}
+.profile .blurbs .inner .section:nth-child(2) .details-table tr td:nth-child(1) {
+    width: 25.92%;
+    max-width: 25.92%;
+    background: #BFDBFE;
+    background: var(--even-lighter-blue);
+    color: #1D4ED8;
+    color: var(--logo-blue);
+    font-weight: bold;
+    width: 33%;
+}
+.profile .blurbs .inner .section:nth-child(2) .details-table tr td:nth-child(3) {
+    width: 46.30%;
+    max-width: 46.30%;
+    background: #BFDBFE;
+    background: var(--even-lighter-blue);
+    color: #1D4ED8;
+    color: var(--logo-blue);
+    font-weight: bold;
+    width: 33%;
+}
+.profile .blurbs .inner .section:nth-child(2) .details-table tr td:nth-child(2),
+.profile .blurbs .inner .section:nth-child(2) .details-table tr td:nth-child(4) {
+    width: 13.89%;
+    max-width: 13.89%;
+}
+.profile .blurbs .inner .section:nth-child(2) .details-table tr td p {
+    margin: 0;
+    overflow-wrap: break-word;
+    word-break: break-word;
+}
+.profile .blurbs .inner .section:nth-child(2) .details-table tr td * {
+    max-width: 100%;
+}
+.profile .blurbs .inner .section:nth-child(2) .edit-link {
+    text-align: left;
+    margin: 3px 5px 4px 5px;
+}
+
+/* About */
+
+.profile .blurbs .inner .section:nth-child(1) {
+    order: 2;
+    padding: 7px 10px;
+    margin: 10px 0px 0px 0px;
+}
+.profile .blurbs .inner .section:nth-child(1) h4:nth-child(1) {
+    display: flex;
+    flex-grow: 1;
+    align-items: center;
+    width: auto !important;
+    background: #f9c56c;
+    background: var(--light-orange);
+    padding: 2px 7px;
+    margin: -10px -10px 10px -10px !important;
+    color: #ED0707;
+    color: var(--dark-orange);
+    font-size: 0px;
+}
+.profile .blurbs .inner .section:nth-child(1) h4:nth-child(1)::before {
+    content: var(--user-name);
+    font-size: .8rem;
+    letter-spacing: 0.5px;
+}
+.profile .blurbs .inner .section:nth-child(1) h4:nth-child(1)::after {
+    content: "'s About";
+    font-size: .8rem;
+    letter-spacing: 0.5px;
+}
+
+/* Friends */
+
+.profile .friends {
+    margin-top: -10px;
+}
+
+/* Comments */
+
+.profile #comments {
+    margin-top: 10px;
+}
+
+/* MOBILES (Max 600px) */
+
+@media (max-width: 600px) {
+
+    /* Nav Music Container */
+
+    .nav-music-container .nav {
+        justify-content: flex-start;
+    }
+    .nav-music-container .nav .left {
+        flex-shrink: 0;
+    }
+    .nav-music-container .nav .right {
+        overflow-x: auto;
+        white-space: nowrap;
+        display: flex;
+        align-items: center;
+        width: 100%;
+        scrollbar-width: none;
+        -ms-overflow-style: none;
+    }
+    .nav-music-container .nav .right::-webkit-scrollbar {
+        width: 0px;
+        height: 0px;
+    }
+    .nav-music-container .nav .right .links {
+        display: flex;
+        flex-wrap: nowrap;
+    }
+}

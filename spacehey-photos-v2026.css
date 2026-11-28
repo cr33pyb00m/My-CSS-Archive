@@ -2,14 +2,14 @@
 /*
  * ===================================================
  * SpaceHey Photos Layout
- * Last updated: August 07, 2026 - 11:46 AM
+ * Last updated: November 28, 2026 - 15:18 PM
  * Status: Active (Bug fixes and future updates)
  * ===================================================
  */
 
 :root {
-    --shp-logo: url("https://file.garden/aZQEtGMXd3dvbXg4/IMGs/Alternative-Logos/Full_logo/spacehey_photos_logo_white.png");
-    --shp-icon: url("https://file.garden/aZQEtGMXd3dvbXg4/IMGs/Alternative-Logos/Icon/spacehey_photos_logo_blue.png");
+    --shp-logo: url("https://file.garden/awNHgjKXwtNst-f3/Images/Alternative-Logos/Full-logo/spacehey_photos_logo_white.png");
+    --shp-icon: url("https://file.garden/awNHgjKXwtNst-f3/Images/Alternative-Logos/Icon/spacehey_photos_logo_blue.png");
     --variable-text: "Albums / Album / Photo";
     --logo-blue: #1D4ED8;
     --darker-blue: #1E40AF;

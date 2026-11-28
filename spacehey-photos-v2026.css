@@ -1,0 +1,608 @@
+﻿
+/*
+ * ===================================================
+ * SpaceHey Photos Layout
+ * Last updated: November 28, 2026 - 15:40 PM
+ * Status: Active (Bug fixes and future updates)
+ * ===================================================
+ */
+
+:root {
+    --shp-logo: url("https://file.garden/awNHgjKXwtNst-f3/Images/Alternative-Logos/Full-logo/spacehey_photos_logo_white.png");
+    --shp-icon: url("https://file.garden/awNHgjKXwtNst-f3/Images/Alternative-Logos/Icon/spacehey_photos_logo_blue.png");
+    --variable-text: "Albums / Album / Photo";
+    --logo-blue: #1D4ED8;
+    --darker-blue: #1E40AF;
+    --lighter-blue: #60A5FA;
+    --even-lighter-blue: #BFDBFE;
+    --lightest-blue: #DBEAFE;
+    --darker-gray: #545454;
+    --lighter-gray: #eeeeee;
+    --red: #c00c00;
+}
+
+/* Nav */
+
+nav {
+    margin-bottom: 75px;
+}
+nav .top .center form label {
+    font-size: 0px; 
+}
+nav .top .center form label::before {
+    content: "Search Albums:";
+    font-size: 12px;
+}
+
+/* Main */
+
+main {
+    position: relative;
+    padding: 0px 0px 10px 0px;
+}
+
+/* Left */
+
+.row .col.left {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    padding: 0px 0px;
+    text-align: right;
+}
+.row .col.left .edit-info {
+    background: transparent;
+    border: none;
+    padding: 0px 10px;
+}
+.row .col.left .edit-info .profile-pic,
+.row .col.left .edit-info .author-details h4,
+.row .col.left .edit-info .author-details .publish-date,
+.row .col.left .edit-info .author-details .category {
+    display: none;
+}
+.row .col.left .edit-info .author-details .links a {
+    display: inline-flex;
+    align-items: center;
+    line-height: 1.2;
+    color: #003399;
+    color: var(--darker-blue);
+    font-size: 0px;
+    font-weight: bold;
+    text-decoration: none;
+}
+.row .col.left .edit-info .author-details .links a:hover,
+.row .col.left .edit-info .author-details .links a:active {
+    color: #c00c00;
+    text-decoration: underline;
+}
+.row .col.left .edit-info .author-details .links a:nth-child(1),
+.row .col.left .edit-info .author-details .links a:nth-child(2) {
+    display: none;
+}
+.row .col.left .edit-info .author-details .links a:nth-child(3)::before {
+    content: "Report";
+    margin-right: 0.5em;
+    font-size: 12px;
+}
+.row .col.left .edit-info .author-details .links a:nth-child(3)::after {
+    content: var(--variable-text);
+    font-size: 12px;
+}
+
+/* Right */
+
+.row .col.right {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    padding: 7px 10px;
+}
+
+/* Title */
+
+.row .col.right .title {
+    display: none;
+}
+
+/* Edit, Delete & Pin to Blog */
+
+.col.right > p {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    line-height: 1.2;
+    padding: 0px 10px;
+    margin: -10px -10px 10px -10px !important;
+    font-size: 0px;
+}
+.col.right > p a {
+    color: #003399;
+    color: var(--darker-blue);
+    font-size: 0px;
+    font-weight: bold;
+    font-family: Verdana, Arial, sans-serif;
+    text-decoration: none;
+}
+.col.right > p a:hover,
+.col.right > p a:active {
+    color: #c00c00;
+    text-decoration: underline;
+}
+.col.right > p a:nth-child(1),
+.col.right > p a:nth-child(3) {
+    display: none;
+}
+.col.right > p a:nth-child(2)::before {
+    content: "Delete";
+    margin-right: 0.5em;
+    font-size: 12px;
+}
+.col.right > p a:nth-child(2)::after {
+    content: var(--variable-text);
+    font-size: 12px;
+}
+.row .col.right > br {
+    display: none;
+}
+
+/* Content */
+
+.row .col.right .content {
+    width: 100%;
+    height: 100%;
+    padding: 0px 0px;
+}
+.row .col.right .content p {
+    border: none;
+    margin: 0;
+    line-height: 1.2;
+}
+
+/* Nav Photo Container */
+
+.nav-photo-container {
+    position: absolute; 
+    top: -75px;
+    left: 0px;
+    width: 100%;
+    margin: 0 auto;
+    font-family: Verdana, Arial, Helvetica, sans-serif;
+}
+.nav-photo-container .nav .top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 50px;
+    background: #ffffff;
+}
+.nav-photo-container .nav .top .left {
+    display: flex;
+    align-items: center;
+}
+.nav-photo-container .nav .top .left h2 {
+    display: flex;
+    align-items: center;
+    color: #003399;
+    color: var(--logo-blue);
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+}
+.nav-photo-container .nav .top .left h2::after {
+    content: " | ";
+    color: black;
+    margin: 0 8px;
+    color: #545454;
+    color: var(--darker-gray);
+    font-size: 14px;
+    font-weight: normal;
+}
+.nav-photo-container .nav .top .left a {
+    display: flex;
+    align-items: center;
+    color: #c00c00;
+    font-size: 12px;
+    font-weight: bold;
+    text-decoration: none;
+}
+.nav-photo-container .nav .top .left a:hover,
+.nav-photo-container .nav .top .left a:active {
+    color: #c00c00;
+    text-decoration: underline;
+}
+.nav-photo-container .nav .top .left h2 img.icon {
+    content: var(--shp-icon);
+}
+.nav-photo-container .nav .top .left .icon {
+    width: 16px;
+    height: 16px;
+    margin-right: 0.5em;
+}
+.nav-photo-container .nav .top .right .links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.nav-photo-container .nav .top .right .links li {
+    text-align: right;
+}
+.nav-photo-container .nav .top .right .links a {
+    line-height: 1.2;
+    color: #003399;
+    color: var(--darker-blue);
+    font-size: 12px;
+    font-weight: bold;
+    text-decoration: none;
+}
+.nav-photo-container .nav .top .right .links a:hover,
+.nav-photo-container .nav .top .right .links a:active {
+    color: #c00c00;
+    text-decoration: underline;
+}
+.nav-photo-container .nav .bottom .album-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 25px;
+    background: #DBEAFE;
+    background: var(--lightest-blue);
+    border-top: 1px solid #60A5FA;
+    border-top: 1px solid var(--lighter-blue);
+    padding: 4px 10px;
+}
+.nav-photo-container .nav .bottom .album-header h2 {
+    width: 70%;
+    margin: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    color: #000000;
+    font-size: 13px;
+    font-weight: bold;
+    font-family: Verdana, Arial, sans-serif;
+    text-transform: uppercase;
+    text-overflow: ellipsis;
+}
+.nav-photo-container .nav .bottom .album-header .links {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.nav-photo-container .nav .bottom .album-header .links li {
+    display: flex;
+    align-items: center;
+}
+.nav-photo-container .nav .bottom .album-header .links li a {
+    color: #003399;
+    color: var(--darker-blue);
+    font-size: 12px;
+    font-weight: bold;
+    text-decoration: none;
+}
+.nav-photo-container .nav .bottom .album-header .links li a:hover,
+.nav-photo-container .nav .bottom .album-header .links li a:active {
+    color: #c00c00;
+    text-decoration: underline;
+}
+.nav-photo-container .nav .bottom .album-header .links li:not(:last-child)::after {
+    content: " | ";
+    color: black;
+    margin: 0 8px;
+    color: #545454;
+    color: var(--darker-gray);
+    font-size: 14px;
+    font-weight: normal;
+}
+
+/* Albums & Photos */
+
+.albums-grid,
+.photos-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: center;
+    max-width: 100%;
+    margin: 25px auto;
+}
+.albums-grid .album-item,
+.photos-grid .photo-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 160px;
+    text-align: center;
+}
+.albums-grid .album-item .album-border,
+.photos-grid .photo-item .photo-border {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    width: 130px;
+    height: 110px;
+    border: 2px solid #60A5FA;
+    border: 2px solid var(--lighter-blue);
+    box-sizing: border-box;
+    padding: 5px;
+    margin-bottom: 10px;
+}
+.albums-grid .album-item .album-border:hover,
+.photos-grid .photo-item .photo-border:hover {
+    cursor: pointer;
+}
+.albums-grid .album-item .album-border a,
+.photos-grid .photo-item .photo-border a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+.albums-grid .album-item .album-border img.album-view,
+.photos-grid .photo-item .photo-border img.photo-view {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    border: 1px solid #eeeeee;
+    border: 1px solid var(--lighter-gray);
+    box-sizing: border-box;
+    transition: filter 0.9s ease-in-out;
+
+}
+.albums-grid .album-item .album-border img.album-view:not([src]),
+.albums-grid .album-item .album-border img.album-view[src=""],
+.photos-grid .photo-item .photo-border img.photo-view:not([src]),
+.photos-grid .photo-item .photo-border img.photo-view[src=""] {
+    content: url("https://creepyboom.neocities.org/IMGs/Style/default_photos.png");
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.albums-grid .album-item .album-border:hover img.album-view,
+.photos-grid .photo-item .photo-border:hover img.photo-view {
+    filter: contrast(5000%);
+}
+.albums-grid .album-item .album-details,
+.photos-grid .photo-item .photo-details {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+.albums-grid .album-item .album-details .album-title,
+.photos-grid .photo-item .photo-details .photo-title,
+.photos-grid .photo-item .photo-details .post-comment-link {
+    color: #003399;
+    color: var(--darker-blue);
+    font-size: 12px;
+    font-weight: bold;
+    text-decoration: none;
+}
+.photos-grid .photo-item .photo-details .photo-title {
+    color: #000000;
+}
+.albums-grid .album-item .album-details .album-title:hover,
+.photos-grid .photo-item .photo-details .photo-title:hover,
+.photos-grid .photo-item .photo-details .post-comment-link:hover,
+.photos-grid .photo-item .photo-details .view-comment-link:hover,
+.albums-grid .album-item .album-details .album-title:active,
+.photos-grid .photo-item .photo-details .photo-title:active,
+.photos-grid .photo-item .photo-details .post-comment-link:active,
+.photos-grid .photo-item .photo-details .view-comment-link:active {
+    color: #c00c00;
+    text-decoration: underline;
+}
+.albums-grid .album-item .album-details .photo-count,
+.photos-grid .photo-item .photo-details .view-comment-link {
+    color: #545454;
+    color: var(--darker-gray);
+    font-size: 12px;
+    font-family: Verdana, sans-serif;
+}
+
+/* View Photo */
+
+.photo-view-container {
+    display: flex;
+    width: 100%;
+    gap: 20px;
+    align-items: flex-start;
+}
+.photo-view-container .photo-main {
+    flex: 0 0 60%;
+    text-align: center;
+}
+.photo-view-container .photo-main .photo-border {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    width: 100%;
+    height: 100%;
+    border: 2px solid #60A5FA;
+    border: 2px solid var(--lighter-blue);
+    box-sizing: border-box;
+    padding: 5px;
+    margin-bottom: 10px;
+}
+.photo-view-container .photo-main .photo-border:hover {
+    cursor: pointer;
+}
+.photo-view-container .photo-main .photo-border a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+.photo-view-container .photo-main .photo-border img.photo-view {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    border: 1px solid #eeeeee;
+    border: 1px solid var(--lighter-gray);
+    box-sizing: border-box;
+    transition: filter 0.9s ease-in-out;
+
+}
+.photo-view-container .photo-main .photo-border img.photo-view:not([src]),
+.photo-view-container .photo-main .photo-border img.photo-view[src=""] {
+    content: url("https://creepyboom.neocities.org/IMGs/Style/default_photos.png");
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.photo-view-container .photo-main .photo-border:hover img.photo-view {
+    filter: contrast(5000%);
+}
+.photo-view-container .photo-main .photo-border img.logo {
+    content: var(--shp-logo);
+}
+.photo-view-container .photo-main .photo-border img.logo {
+    position: absolute;
+    right: 15px;
+    bottom: 15px;
+    z-index: 10;
+    width: 40%;
+    height: 10%;
+    pointer-events: none;
+    user-select: none;
+    -webkit-user-drag: none;
+    filter: drop-shadow(1px 1px 2px rgba(0, 0, 0, 0.5));
+}
+.photo-view-container .photo-main .photo-description {
+    color: #000000;
+    font-size: 12px;
+    font-family: Verdana, sans-serif;
+}
+.photo-view-container .photo-main .photo-description p {
+    margin: revert !important;
+    line-height: normal !important;
+}
+
+/* Photo Url Info */
+
+.photo-url-info {
+    flex: 1 1 40%;
+    border: 2px solid #60A5FA;
+    border: 2px solid var(--lighter-blue);
+    overflow: hidden;
+}
+.photo-url-info .heading {
+    background: #60A5FA;
+    background: var(--lighter-blue);
+    color: #ffffff;
+    padding: 2px 7px;
+}
+.photo-url-info .heading h4 {
+    display: inline-block;
+    margin: 0;
+}
+.photo-url-info .inner {
+    padding: 7px;
+}
+.photo-url-info .inner .link-row b {
+    display: block;
+    color: #000000;
+    font-size: 12px;
+}
+.photo-url-info .inner .link-row .input-container {
+    margin: 5px 0px;
+}
+.photo-url-info .inner .link-row .input-container .input-field {
+    width: 100%;
+    height: 20px;
+    background: #ffffff;
+    border: 1px solid #000000;
+    box-sizing: border-box;
+    padding: 0px 5px;
+    font-size: 10px;
+    line-height: 20px;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+/* Kudos */
+
+.row .col.right .kudos {
+    display: none;
+    width: 60%;
+    margin: 10px 0; 
+    text-align: center; 
+}
+.row .col.right .kudos p {
+    margin: 0;
+    line-height: 1.2;
+}
+.row .col.right .kudos p b, 
+.row .col.right .kudos p b span {
+    display: inline-block;
+}
+.row .col.right .kudos form {
+    margin-top: 7px;  
+}
+
+/* Comments */
+
+.row .col.right .comments {
+    display: none;
+    width: 60%;
+    border: 2px solid #60A5FA;
+    border: 2px solid var(--lighter-blue);
+}
+.row .col.right .comments .heading {
+    background: #60A5FA;
+    background: var(--lighter-blue);
+    border: none;
+    padding: 2px 7px;
+    margin: 0px 0px; 
+    color: #ffffff;
+    padding: 2px 7px;
+}
+.row .col.right .comments .heading h4 {
+    display: inline-block;
+    margin: 0;
+}
+.row .col.right .comments .inner table.comments-table td {
+    background: #DBEAFE;
+    background: var(--lightest-blue);
+    vertical-align: top;
+}
+.row .col.right .comments .inner table.comments-table td:first-child {
+    width: 38%;
+    background: #BFDBFE;
+    background: var(--even-lighter-blue);
+    color: #1D4ED8;
+    color: var(--logo-blue);
+    font-weight: bold;
+    text-align: center;
+}
+
+/* MOBILES (Max 600px) */
+
+@media (max-width: 600px) {
+
+    .photo-view-container {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .photo-main,
+    .photo-url-info {
+        flex: 0 0 100%;
+    }
+    .photo-main,
+    .photo-url-info,
+    .row .col.right .kudos,
+    .row .col.right .comments {
+        width: 100%;
+    }
+}
